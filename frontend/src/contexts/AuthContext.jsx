@@ -63,20 +63,12 @@ export const AuthProvider = ({ children }) => {
     setUser((prev) => ({ ...prev, ...updated }));
   };
 
-<<<<<<< HEAD
-  const isAdmin = user?.role === 'admin' || user?.role === 'authority';
-
-  return (
-    <AuthContext.Provider
-      value={{ user, token, loading, isAdmin, login, adminLogin, register, logout, updateUser, fetchMe }}
-=======
   const isAdmin = user?.role === 'admin' || user?.role === 'authority' || user?.role === 'superadmin';
   const isSuperadmin = user?.role === 'superadmin';
 
   return (
     <AuthContext.Provider
       value={{ user, token, loading, isAdmin, isSuperadmin, login, adminLogin, register, logout, updateUser, fetchMe }}
->>>>>>> 51aca75 (Put Manage Admin Module)
     >
       {children}
     </AuthContext.Provider>

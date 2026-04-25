@@ -124,14 +124,11 @@ export default function RegisterPage() {
             Already have an account?{' '}
             <Link to="/login" className="text-primary font-semibold hover:underline">Log in</Link>
           </p>
-<<<<<<< HEAD
-=======
           <p className="text-center text-sm text-gray-500 mt-3">
           <Link to="/" className="text-primary hover:underline">
           Back to Home
           </Link>
 </p>
->>>>>>> 51aca75 (Put Manage Admin Module)
         </div>
       </div>
     </div>

@@ -94,14 +94,11 @@ export default function LoginPage() {
             Don't have an account?{' '}
             <Link to="/register" className="text-primary font-semibold hover:underline">Sign up</Link>
           </p>
-<<<<<<< HEAD
-=======
           <p className="text-center text-sm text-gray-500 mt-3">
           <Link to="/" className="text-primary hover:underline">
           Back to Home
           </Link>
           </p>
->>>>>>> 51aca75 (Put Manage Admin Module)
         </div>
       </div>
     </div>
